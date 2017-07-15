@@ -1,4 +1,4 @@
-CK-FROG v0.10
+CK-FROG v0.10 7/14/17
 
 ## Note Spec
 ``````````
@@ -22,8 +22,11 @@ notes: [
 ]
 ``````````
 ## Teacher View 
-Configure a CK Student activity
+Configuration a CK Student activity
+![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/teacher1.png)
+![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/teacher2.png)
+![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/teacher3.png)
 
 ## Student View
 Generated from the teachers configuration of the activity
-[](CK-FROG/wiki_images/student1.png)
+[(https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/student1.png)
