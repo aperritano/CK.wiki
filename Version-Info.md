@@ -1,3 +1,5 @@
+[FROG Core Repo](https://github.com/chili-epfl/FROG/wiki) 
+
 CK-FROG v0.10 7/14/17
 
 ## Note Spec
