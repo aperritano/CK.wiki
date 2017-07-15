@@ -1,8 +1,8 @@
 CK-FROG v0.10
 
-Note Spec
-
-  notes: [
+## Note Spec
+``````````
+notes: [
     {
       id: '1',
       isPublished: true,
@@ -20,3 +20,7 @@ Note Spec
       discussion: ''
     }
 ]
+``````````
+## Teacher View 
+Configure a CK Student activity
+
