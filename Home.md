@@ -22,17 +22,17 @@ notes: [
 ]
 ``````````
 ## Teacher View - Configuration a CK Student activity
-## 'Board' set creation
+### 1.  'Board' set creation
 
 ***
 
 ![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/teacher1.png)
-## Multiple Note types can be defined.
+### 2.   Multiple Note types can be defined.
 
 ***
 
 ![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/teacher3.png)
-## Tag sets can be defined.
+### 3. Tag sets can be defined.
 
 ***
 
