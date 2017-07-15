@@ -41,5 +41,5 @@ notes: [
 ![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/teacher2.png)
 
 ## Student View
-Generated from the teachers configuration of the activity
+Generated from the configuration of the activity in the graph editor
 ![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/student1.png)
