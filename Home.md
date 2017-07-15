@@ -24,3 +24,6 @@ notes: [
 ## Teacher View 
 Configure a CK Student activity
 
+## Student View
+Generated from the teachers configuration of the activity
+CK-FROG/wiki_images/student1.png
