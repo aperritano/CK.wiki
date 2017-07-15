@@ -42,4 +42,4 @@ notes: [
 
 ## Student View
 Generated from the teachers configuration of the activity
-[(https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/student1.png)
+![](https://github.com/aperritano/CK-FROG/blob/develop/wiki_images/student1.png)
